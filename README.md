@@ -19,8 +19,8 @@ Graduado en **DAM** y especializado en **Ciberseguridad en Entornos de las Tecno
 
 - Me interesa la ciberseguridad en todas sus áreas, en especial la **auditoría de seguridad** y el **análisis forense**.
 - Llevo mis proyectos de principio a fin, desde la idea hasta una versión publicada que cualquiera puede descargar y
-  usar, como **Lumen Office** (suite ofimática), **WebAudit-Sec** (auditor de seguridad web) y **ForensiX Hash** (hashing
-  forense).
+  usar, como **Lumen Office** (suite ofimática), **WebAudit-Sec** (auditor de seguridad web), **ForensiX Hash** (hashing
+  forense) y **SecureChat** (mensajería cifrada de extremo a extremo).
 - Mi objetivo es trabajar en ciberseguridad y seguir creando herramientas que ayuden a proteger sistemas y datos.
 - Aprendo rápido y me adapto bien a nuevas tecnologías y retos.
 
@@ -68,6 +68,23 @@ custodia. Instalador para Windows, web local y línea de comandos, con actualiza
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
   <img alt="Licencia MIT" src="https://img.shields.io/badge/licencia-MIT-green?style=flat-square">
+</p>
+
+### 💬 [SecureChat](https://github.com/ZaperMaster/securechat)
+
+Mensajería con **cifrado de extremo a extremo** al estilo de Signal, hecha desde cero: **X3DH + Double Ratchet**,
+protección **poscuántica** (PQXDH con ML-KEM-768) y **remitente oculto** para que el servidor no sepa quién escribe.
+Chats, grupos con *sender keys*, llamadas y videollamadas, fotos y notas de voz, varios dispositivos por cuenta,
+bloqueos y código de recuperación. App para Windows con actualizaciones firmadas, app de Android y versión web.
+
+<p>
+  <a href="https://zapermaster.github.io/securechat/"><img alt="Web" src="https://img.shields.io/badge/Web-SecureChat-3ddc97?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0b1813"></a>
+  <a href="https://github.com/ZaperMaster/securechat/releases/latest"><img alt="Descargar" src="https://img.shields.io/github/v/release/ZaperMaster/securechat?style=flat-square&label=Descargar&color=2f9e6e&labelColor=0b1813"></a>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+  <img alt="libsodium" src="https://img.shields.io/badge/libsodium-2f9e6e?style=flat-square">
+  <img alt="Electron" src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white">
+  <img alt="WebRTC" src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white">
 </p>
 
 ## 📂 Otros proyectos
@@ -125,6 +142,7 @@ custodia. Instalador para Windows, web local y línea de comandos, con actualiza
 - OWASP como referencia en el análisis y en el desarrollo.
 - Detección con reglas Sigma y análisis de logs.
 - Firma digital de software y licencias (Ed25519) y actualizaciones verificadas.
+- Criptografía aplicada: protocolos de mensajería segura (X3DH, Double Ratchet, PQXDH) y cifrado de extremo a extremo.
 
 ---
 
