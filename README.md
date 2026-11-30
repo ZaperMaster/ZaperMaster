@@ -20,7 +20,7 @@ Graduado en **DAM** y especializado en **Ciberseguridad en Entornos de las Tecno
 - Me interesa la ciberseguridad en todas sus áreas, en especial la **auditoría de seguridad** y el **análisis forense**.
 - Llevo mis proyectos de principio a fin, desde la idea hasta una versión publicada que cualquiera puede descargar y
   usar, como **Lumen Office** (suite ofimática), **WebAudit-Sec** (auditor de seguridad web), **ForensiX Hash** (hashing
-  forense) y **SecureChat** (mensajería cifrada de extremo a extremo).
+  forense), **Mini-SIEM** (detección con reglas Sigma) y **SecureChat** (mensajería cifrada de extremo a extremo).
 - Mi objetivo es trabajar en ciberseguridad y seguir creando herramientas que ayuden a proteger sistemas y datos.
 - Aprendo rápido y me adapto bien a nuevas tecnologías y retos.
 
@@ -68,6 +68,22 @@ custodia. Instalador para Windows, web local y línea de comandos, con actualiza
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
   <img alt="Licencia MIT" src="https://img.shields.io/badge/licencia-MIT-green?style=flat-square">
+</p>
+
+### 🚨 [Mini-SIEM](https://github.com/ZaperMaster/mini-siem)
+
+SIEM casero hecho desde cero: recoge los logs de varios equipos (**syslog, Event Log de Windows, Sysmon, nginx**),
+los normaliza y los analiza con **reglas Sigma** y correlaciones (fuerza bruta, password spraying, usuario creado y
+convertido en administrador...). Agrupa las alertas en **incidentes**, las enriquece con GeoIP, listas de amenazas e
+inventario, muestra la **cobertura MITRE ATT&CK** y avisa al móvil. Panel web instalable con editor de reglas, tests y
+prueba contra el histórico, y actualizaciones automáticas.
+
+<p>
+  <a href="https://zapermaster.github.io/mini-siem/"><img alt="Web" src="https://img.shields.io/badge/Web-Mini--SIEM-1f5fbf?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="Sigma" src="https://img.shields.io/badge/Sigma-reglas-b3261e?style=flat-square">
+  <img alt="MITRE ATT&CK" src="https://img.shields.io/badge/MITRE_ATT%26CK-cobertura-555555?style=flat-square">
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
 </p>
 
 ### 💬 [SecureChat](https://github.com/ZaperMaster/securechat)
@@ -156,7 +172,7 @@ actualizaciones firmadas), Android, Mac y Linux, y versión web. Más de 170 pru
 
 - Auditoría de seguridad web: cabeceras HTTP, TLS/PKI, cookies y DNS (SPF, DMARC, CAA).
 - OWASP como referencia en el análisis y en el desarrollo.
-- Detección con reglas Sigma y análisis de logs.
+- Detección con reglas Sigma, correlación de eventos y análisis de logs ([Mini-SIEM](https://github.com/ZaperMaster/mini-siem)).
 - Firma digital de software y licencias (Ed25519) y actualizaciones verificadas.
 - Criptografía aplicada: protocolos de mensajería segura (X3DH, Double Ratchet, PQXDH) y cifrado de extremo a extremo.
 
