@@ -74,8 +74,9 @@ custodia. Instalador para Windows, web local y línea de comandos, con actualiza
 
 Mensajería con **cifrado de extremo a extremo** al estilo de Signal, hecha desde cero: **X3DH + Double Ratchet**,
 protección **poscuántica** (PQXDH con ML-KEM-768) y **remitente oculto** para que el servidor no sepa quién escribe.
-Chats, grupos con *sender keys*, llamadas y videollamadas, fotos y notas de voz, varios dispositivos por cuenta,
-bloqueos y código de recuperación. App para Windows con actualizaciones firmadas, app de Android y versión web.
+Chats, grupos con *sender keys*, llamadas y videollamadas (también de grupo), fotos comprimidas como en WhatsApp y
+notas de voz, varios dispositivos por cuenta, copia cifrada y código de recuperación. Apps para Windows (con
+actualizaciones firmadas), Android, Mac y Linux, y versión web. Más de 170 pruebas automáticas y CodeQL en cada cambio.
 
 <p>
   <a href="https://zapermaster.github.io/securechat/"><img alt="Web" src="https://img.shields.io/badge/Web-SecureChat-3ddc97?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0b1813"></a>
