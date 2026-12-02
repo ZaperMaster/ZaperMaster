@@ -117,12 +117,12 @@ actualizaciones firmadas), Android, Mac y Linux, y versión web. Más de 170 pru
 <!-- ACTIVIDAD:INICIO -->
 | Proyecto | Última versión | Último cambio |
 |---|---|---|
-| [**securechat**](https://github.com/ZaperMaster/securechat) | [v1.3.3](https://github.com/ZaperMaster/securechat/releases/tag/v1.3.3) · 30 nov 2026 | Web: sección de descargas más ordenada (botones alineados… <sub>(30 nov 2026)</sub> |
-| [**portfolio**](https://github.com/ZaperMaster/portfolio) | — | Añadir SecureChat como proyecto destacado y actualizar te… <sub>(30 nov 2026)</sub> |
-| [**WebAudit-Sec**](https://github.com/ZaperMaster/WebAudit-Sec) | [v1.0.2](https://github.com/ZaperMaster/WebAudit-Sec/releases/tag/v1.0.2) · 3 nov 2026 | Actualizar el enlace al portfolio <sub>(5 nov 2026)</sub> |
-| [**lumen-office**](https://github.com/ZaperMaster/lumen-office) | [v1.0.2](https://github.com/ZaperMaster/lumen-office/releases/tag/v1.0.2) · 10 nov 2026 | PDF: tablas dibujadas con celdas y sus colores; color de … <sub>(10 nov 2026)</sub> |
-| [**GestionAulas**](https://github.com/ZaperMaster/GestionAulas) | [v1.0.1](https://github.com/ZaperMaster/GestionAulas/releases/tag/v1.0.1) · 5 nov 2026 | Impedir reservas solapadas, añadir tests y publicar la ve… <sub>(5 nov 2026)</sub> |
+| [**lumen-office**](https://github.com/ZaperMaster/lumen-office) | [v1.0.2](https://github.com/ZaperMaster/lumen-office/releases/tag/v1.0.2) · 10 nov 2026 | Importar PDF: texto plano de las listas sin quitar etique… <sub>(1 dic 2026)</sub> |
 | [**ForensiX-Hash**](https://github.com/ZaperMaster/ForensiX-Hash) | [v1.0.0](https://github.com/ZaperMaster/ForensiX-Hash/releases/tag/v1.0.0) · 3 nov 2026 | Test: esperar con pausas a que termine la operación <sub>(4 nov 2026)</sub> |
+| [**mini-siem**](https://github.com/ZaperMaster/mini-siem) | — | Inventario de ejemplo y soporte para assets.local.yml <sub>(1 dic 2026)</sub> |
+| [**securechat**](https://github.com/ZaperMaster/securechat) | [v1.3.3](https://github.com/ZaperMaster/securechat/releases/tag/v1.3.3) · 30 nov 2026 | Web: sección de descargas más ordenada (botones alineados… <sub>(30 nov 2026)</sub> |
+| [**GestionAulas**](https://github.com/ZaperMaster/GestionAulas) | [v1.0.1](https://github.com/ZaperMaster/GestionAulas/releases/tag/v1.0.1) · 5 nov 2026 | Impedir reservas solapadas, añadir tests y publicar la ve… <sub>(5 nov 2026)</sub> |
+| [**WebAudit-Sec**](https://github.com/ZaperMaster/WebAudit-Sec) | [v1.0.2](https://github.com/ZaperMaster/WebAudit-Sec/releases/tag/v1.0.2) · 3 nov 2026 | Actualizar el enlace al portfolio <sub>(5 nov 2026)</sub> |
 
 <sub>Se actualiza automáticamente cada día.</sub>
 <!-- ACTIVIDAD:FIN -->
