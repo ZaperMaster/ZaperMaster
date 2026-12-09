@@ -20,7 +20,7 @@ Graduado en **DAM** y especializado en **Ciberseguridad en Entornos de las Tecno
 - Me interesa la ciberseguridad en todas sus áreas, en especial la **auditoría de seguridad** y el **análisis forense**.
 - Llevo mis proyectos de principio a fin, desde la idea hasta una versión publicada que cualquiera puede descargar y
   usar, como **Lumen Office** (suite ofimática), **WebAudit-Sec** (auditor de seguridad web), **ForensiX Hash** (hashing
-  forense), **Mini-SIEM** (detección con reglas Sigma) y **SecureChat** (mensajería cifrada de extremo a extremo).
+  forense), **Mini-SIEM** (detección con reglas Sigma), **PhishLens** (análisis de correos de phishing) y **SecureChat** (mensajería cifrada de extremo a extremo).
 - Mi objetivo es trabajar en ciberseguridad y seguir creando herramientas que ayuden a proteger sistemas y datos.
 - Aprendo rápido y me adapto bien a nuevas tecnologías y retos.
 
@@ -85,6 +85,23 @@ prueba contra el histórico, y actualizaciones automáticas.
   <img alt="Sigma" src="https://img.shields.io/badge/Sigma-reglas-b3261e?style=flat-square">
   <img alt="MITRE ATT&CK" src="https://img.shields.io/badge/MITRE_ATT%26CK-cobertura-555555?style=flat-square">
   <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
+</p>
+
+### 🎣 [PhishLens](https://github.com/ZaperMaster/PhishLens)
+
+Analizador de correos sospechosos que funciona **100 % en el navegador**: arrastras un `.eml` y revisa
+**SPF, DKIM y DMARC** (y si de verdad autentican al remitente), el remitente (**homógrafos**, dominios parecidos a
+marcas, TLD inexistentes, dominios al azar), el contenido (asuntos ofuscados con caracteres invisibles, falsa
+seguridad, peticiones de datos, cebos de dinero), la ruta, los enlaces y los adjuntos (**SHA-256**, doble extensión,
+macros). Da un veredicto 🟢/🟡/🔴 razonado y exporta el informe. El correo nunca sale del equipo: sin servidor, CSP
+estricta y **Trusted Types**.
+
+<p>
+  <a href="https://zapermaster.github.io/PhishLens/"><img alt="Web" src="https://img.shields.io/badge/Web-PhishLens-2f6bff?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://github.com/ZaperMaster/PhishLens/releases/latest"><img alt="Versión" src="https://img.shields.io/github/v/release/ZaperMaster/PhishLens?style=flat-square&label=versi%C3%B3n&color=2f6bff"></a>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white">
+  <img alt="Vitest" src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white">
 </p>
 
 ### 💬 [SecureChat](https://github.com/ZaperMaster/securechat)
