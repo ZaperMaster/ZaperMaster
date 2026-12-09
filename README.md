@@ -80,6 +80,7 @@ prueba contra el histórico, y actualizaciones automáticas.
 
 <p>
   <a href="https://zapermaster.github.io/mini-siem/"><img alt="Web" src="https://img.shields.io/badge/Web-Mini--SIEM-1f5fbf?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://github.com/ZaperMaster/mini-siem/releases/latest"><img alt="Descargar" src="https://img.shields.io/github/v/release/ZaperMaster/mini-siem?style=flat-square&label=Descargar&color=1f5fbf"></a>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="Sigma" src="https://img.shields.io/badge/Sigma-reglas-b3261e?style=flat-square">
   <img alt="MITRE ATT&CK" src="https://img.shields.io/badge/MITRE_ATT%26CK-cobertura-555555?style=flat-square">
