@@ -20,7 +20,8 @@ Graduado en **DAM** y especializado en **Ciberseguridad en Entornos de las Tecno
 - Me interesa la ciberseguridad en todas sus áreas, en especial la **auditoría de seguridad** y el **análisis forense**.
 - Llevo mis proyectos de principio a fin, desde la idea hasta una versión publicada que cualquiera puede descargar y
   usar, como **Lumen Office** (suite ofimática), **WebAudit-Sec** (auditor de seguridad web), **ForensiX Hash** (hashing
-  forense), **Mini-SIEM** (detección con reglas Sigma), **PhishLens** (análisis de correos de phishing) y **SecureChat** (mensajería cifrada de extremo a extremo).
+  forense), **Mini-SIEM** (detección con reglas Sigma), **PhishLens** (análisis de correos de phishing), **SecureChat** (mensajería cifrada de extremo a extremo) y
+  **Limpiador de metadatos** (privacidad de fotos y documentos).
 - Mi objetivo es trabajar en ciberseguridad y seguir creando herramientas que ayuden a proteger sistemas y datos.
 - Aprendo rápido y me adapto bien a nuevas tecnologías y retos.
 
@@ -120,6 +121,21 @@ actualizaciones firmadas), Android, Mac y Linux, y versión web. Más de 170 pru
   <img alt="libsodium" src="https://img.shields.io/badge/libsodium-2f9e6e?style=flat-square">
   <img alt="Electron" src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white">
   <img alt="WebRTC" src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white">
+</p>
+
+### 🧹 [Limpiador de metadatos](https://github.com/ZaperMaster/limpiador-metadatos)
+
+Muestra y elimina los datos ocultos de **fotos, PDF, Word y Excel** antes de compartirlos: **ubicación GPS**, autor,
+empresa, fechas o modelo de cámara. Limpia las imágenes **sin recomprimirlas**, vuelve a leer cada copia para
+**verificar el resultado** y nunca toca el original. Todo en tu equipo, sin enviar nada a internet. Aplicación de línea
+de comandos con ejecutable para Windows.
+
+<p>
+  <a href="https://github.com/ZaperMaster/limpiador-metadatos/releases/latest"><img alt="Descargar" src="https://img.shields.io/github/v/release/ZaperMaster/limpiador-metadatos?style=flat-square&label=Descargar&color=0f766e"></a>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="pypdf" src="https://img.shields.io/badge/pypdf-B30B00?style=flat-square">
+  <img alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white">
+  <img alt="Licencia MIT" src="https://img.shields.io/badge/licencia-MIT-green?style=flat-square">
 </p>
 
 ## 📂 Otros proyectos
