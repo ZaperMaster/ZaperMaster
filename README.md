@@ -127,8 +127,8 @@ actualizaciones firmadas), Android, Mac y Linux, y versión web. Más de 170 pru
 
 Muestra y elimina los datos ocultos de **fotos, PDF, Word y Excel** antes de compartirlos: **ubicación GPS**, autor,
 empresa, fechas o modelo de cámara. Limpia las imágenes **sin recomprimirlas**, vuelve a leer cada copia para
-**verificar el resultado** y nunca toca el original. Todo en tu equipo, sin enviar nada a internet. Aplicación de línea
-de comandos con ejecutable para Windows.
+**verificar el resultado** y nunca toca el original. Todo en tu equipo, sin enviar nada a internet. Aplicación para
+Windows: **arrastra los archivos a la ventana** y listo. También se puede usar desde la terminal.
 
 <p>
   <a href="https://github.com/ZaperMaster/limpiador-metadatos/releases/latest"><img alt="Descargar" src="https://img.shields.io/github/v/release/ZaperMaster/limpiador-metadatos?style=flat-square&label=Descargar&color=0f766e"></a>
